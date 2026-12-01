@@ -111,7 +111,7 @@ jobs:
           cd pkg
           sha256sum --check SHA256SUMS
           test "$(cut -d ' ' -f 1 SHA256SUMS)" = "$SHA256"
-      - uses: rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a # v2.1.0
+      - uses: rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f # v2.2.0
       - name: Push the gem
         env:
           VERSION: ${{ needs.build.outputs.version }}
